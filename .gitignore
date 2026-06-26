@@ -1,0 +1,12 @@
+node_modules
+dist
+.env.local
+.env
+.vercel
+.env*
+
+# Model weight files
+*.bin
+*.safetensors
+*.gguf
+*.onnx
